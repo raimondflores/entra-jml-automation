@@ -1,0 +1,14 @@
+{
+  "IT": [
+    "JML-LAB-BASE",
+    "JML-LAB-IT"
+  ],
+  "Finance": [
+    "JML-LAB-BASE",
+    "JML-LAB-FINANCE"
+  ],
+  "HR": [
+    "JML-LAB-BASE",
+    "JML-LAB-HR"
+  ]
+}
