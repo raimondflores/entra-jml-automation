@@ -1,4 +1,5 @@
 EmployeeId,FirstName,LastName,Department,JobTitle,Location,Status
 1001,Alice,Chen,IT,Systems Analyst,Toronto,Active
-1002,Brian,Smith,Finance,Financial Analyst,Toronto,Active
+1002,Brian,Smith,IT,Systems Analyst,Toronto,Inactive
 1003,Emma,Patel,HR,HR Specialist,Toronto,Active
+1004,David,Wilson,Finance,Financial Analyst,Toronto,Inactive
